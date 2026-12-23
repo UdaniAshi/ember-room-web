@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="A private coaching studio in Colombo. Guided personal training in English, Sinhala and Tamil, built entirely around you. Founding spots open — opening 2 January 2027.">
+<meta name="description" content="A private coaching studio in Colombo. Guided personal training in English, Sinhala and Tamil, built entirely around you. Early bird offer open — opening 2 January 2027.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ember Room">
 <meta property="og:title" content="Ember Room — Fitness that evolves around you">
-<meta property="og:description" content="A private coaching studio in Colombo. Guided personal training in English, Sinhala and Tamil, built entirely around you. Founding spots open — opening 2 January 2027.">
+<meta property="og:description" content="A private coaching studio in Colombo. Guided personal training in English, Sinhala and Tamil, built entirely around you. Early bird offer open — opening 2 January 2027.">
 <meta property="og:url" content="https://udaniashi.github.io/ember-room-web/">
 <meta property="og:image" content="https://udaniashi.github.io/ember-room-web/images/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -96,21 +96,39 @@ h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(1.9rem,3vw,2.7
 
 /* JOURNEY INFOGRAPHIC */
 .journey-wrap{display:flex;flex-direction:column;align-items:center;margin:3rem 0 2rem}
-.journey-svg{width:min(720px,100%);height:auto;display:block;margin:0 auto}
-.jn-glow{animation:nglow 12s ease-in-out infinite}
-.jn1{animation-delay:0s}.jn2{animation-delay:2.4s}.jn3{animation-delay:4.8s}.jn4{animation-delay:7.2s}.jn5{animation-delay:9.6s}
-@keyframes nglow{0%,100%{opacity:0}5%,12%{opacity:.35}22%{opacity:0}}
-.orb{transform-origin:280px 230px;animation:orbit 12s linear infinite}
-@keyframes orbit{to{transform:rotate(360deg)}}
-.ember-glow{transform-origin:280px 230px;animation:emberbreath 4s ease-in-out infinite}
+.journey-svg{width:min(960px,100%);height:auto;display:block;margin:0 auto}
+.j-halo{fill:#C85A12;opacity:0;transition:opacity .6s}
+.j-ring{fill:#F5F0EB;stroke:#C8B8A8;stroke-width:2;transition:stroke .5s,fill .5s}
+.j-num{font:500 10px 'DM Sans',sans-serif;letter-spacing:1px;fill:#A4501A}
+.j-ic{stroke:#A4501A;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.j-h{font:500 13px 'DM Sans',sans-serif;letter-spacing:2px;fill:#2A1A12}
+.j-s{font:400 13px 'DM Sans',sans-serif;fill:#6B5D54}
+.j-note{font:italic 400 26px 'Cormorant Garamond',Georgia,serif;fill:#8C4A1A}
+.j-now{display:none}
+.j-node.done .j-ring{stroke:#C85A12}
+.j-node.now .j-halo{opacity:.22}
+.step{transition:background .5s,box-shadow .5s}
+.step.now{background:#fff;box-shadow:0 6px 24px rgba(168,96,48,.18)}
+.ember-glow{transform-origin:500px 250px;animation:emberbreath 4s ease-in-out infinite}
 @keyframes emberbreath{0%,100%{opacity:.75;transform:scale(.94)}50%{opacity:1;transform:scale(1.06)}}
 @media(prefers-reduced-motion:reduce){.ember-glow{animation:none}}
 
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;margin-top:1rem}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:1rem}
 .step{border-top:2px solid var(--acc);padding-top:1.3rem}
 .step-n{font-family:'Cormorant Garamond',Georgia,serif;font-size:2rem;font-weight:300;color:var(--bdr);line-height:1;margin-bottom:.65rem}
 .step-title{font-size:.8rem;font-weight:500;letter-spacing:.03em;color:var(--text);margin-bottom:.4rem}
 .step p{font-size:.83rem;color:var(--text-2);line-height:1.65}
+
+/* DISCOVERY PHOTOS */
+.disc{margin-top:4.5rem}
+.disc h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(1.6rem,2.6vw,2.2rem);font-weight:300;color:var(--text);line-height:1.2;margin-bottom:1.8rem}
+.disc h3 em{font-style:italic;color:var(--acc)}
+.disc-main{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.disc-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:1.2rem}
+.disc img{display:block;width:100%;object-fit:cover}
+.disc-main img{aspect-ratio:3/2}
+.disc-row img{aspect-ratio:1}
+.disc figcaption{font-size:.83rem;color:var(--text-2);line-height:1.6;margin-top:.7rem}
 
 /* PACKAGES — ivory */
 .packages{background:var(--ivory)}
@@ -120,6 +138,8 @@ h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(1.9rem,3vw,2.7
 .pkg-tag{display:inline-block;font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);border:1px solid var(--acc);padding:.17rem .5rem;margin-bottom:1rem;align-self:flex-start}
 .pkg-img{aspect-ratio:16/9;background:linear-gradient(145deg,#CBA882 0%,#967258 55%,#5C3D28 100%);position:relative;overflow:hidden;margin-bottom:1.2rem}
 .pkg-img::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 55% 35%,rgba(255,255,255,.09) 0%,transparent 60%)}
+.pkg-duo{display:grid;grid-template-columns:1fr 1fr;gap:4px;aspect-ratio:16/9;margin-bottom:1.2rem}
+.pkg-duo .pkg-img{aspect-ratio:auto;margin:0}
 .pkg-img-lbl{position:absolute;bottom:.6rem;left:.7rem;font-size:.6rem;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.38)}
 .pkg-name{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.45rem;font-weight:400;color:var(--text);margin-bottom:.45rem}
 .pkg-desc{font-size:.83rem;color:var(--text-2);line-height:1.65;margin-bottom:1.3rem;flex:1}
@@ -189,6 +209,7 @@ h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(1.9rem,3vw,2.7
 .studio-grid{display:grid;grid-template-columns:1fr 1fr;gap:4.5rem;align-items:center}
 .studio-img{background:linear-gradient(145deg,#957060 0%,#6B4A38 55%,#3D2215 100%);aspect-ratio:4/3;position:relative;overflow:hidden}
 .studio-img::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 40% 30%,rgba(255,255,255,.08) 0%,transparent 60%)}
+.studio-img img{display:block;width:100%;height:100%;object-fit:cover}
 .studio-feats{display:flex;flex-direction:column;gap:.8rem;margin-top:1.75rem}
 .studio-feat{display:flex;align-items:baseline;gap:.7rem;font-size:.88rem;color:var(--text-2)}
 .studio-feat::before{content:'';display:inline-block;width:4px;height:4px;border-radius:50%;background:var(--acc);flex-shrink:0;margin-bottom:.08em}
@@ -225,6 +246,9 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
   .hero-img{min-height:280px}
   .what-grid,.app-grid,.studio-grid{grid-template-columns:1fr;gap:3rem}
   .steps{grid-template-columns:1fr 1fr}
+  .disc{margin-top:3.5rem}
+  .disc-main{grid-template-columns:1fr}
+  .disc-row{grid-template-columns:1fr 1fr}
   .pkg-grid{grid-template-columns:1fr}
   .f-grid{grid-template-columns:1fr;gap:2rem}
   .app-mockup{max-width:180px}
@@ -236,6 +260,17 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
   .stats-inner{grid-template-columns:repeat(2,1fr);gap:2.5rem 1.5rem}
   .stats-wrap{padding:3.5rem 1.5rem}
 }
+@media(max-width:900px){.j-h{font-size:16px;letter-spacing:1.5px}.j-s{font-size:16px}}
+@media(max-width:600px){
+  .j-now{display:block;width:100%;text-align:center;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.6rem;line-height:1.2;color:#1D1D1F}
+  .journey-wrap{overflow:hidden;align-items:flex-start;margin:1.5rem 0 1.5rem}
+  .journey-svg{width:147%;max-width:none;margin:0 -23.5%}
+  .j-label{display:none}
+  .j-num{font-size:21px;transform:translateY(14px)}
+  .j-ic{display:none}
+  .j-ring{r:32px}.j-halo{r:46px}
+  .j-note{font-size:33px}
+}
 @media(max-width:500px){
   .steps{grid-template-columns:1fr}
   .app-tiles{grid-template-columns:1fr}
@@ -243,6 +278,7 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
   .hero-actions .btn{text-align:center}
 }
 </style>
+<link rel="stylesheet" href="chunks.css">
 
 <!-- NAV -->
 <nav>
@@ -250,7 +286,7 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
   <ul class="nav-links">
     <li><a href="ember-way.html">The Ember Way</a></li>
     <li><a href="programmes.html">Programmes</a></li>
-    <li><a href="founding.html" class="nav-offer">Founding Offer<span class="offer-tag">Up to 40% off</span></a></li>
+    <li><a href="founding.html" class="nav-offer">Early Bird Offer<span class="offer-tag">Up to 20% off</span></a></li>
     <li><a href="index.html#studio">The Studio</a></li>
     <li><a href="index.html#contact">Contact</a></li>
   </ul>
@@ -262,18 +298,58 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
   <div class="hero-content">
     <p class="eyebrow">Private Coaching · Colombo, Sri Lanka</p>
     <h1>Fitness that evolves<br>around <em>you</em></h1>
-    <p class="hero-sub">Your programme is built around your goals, your lifestyle, and where you are right now — in a space designed to support all of it. Expert personal training with progress you can measure.</p>
-    <div class="hero-actions">
-      <a href="#packages" class="btn btn-filled">Find your programme →</a>
-      <a href="#how" class="btn btn-ghost">See how it works</a>
-    </div>
+    <p class="hero-sub">Private coaching built around <span class="hl">your goals, your body and your life</span>, with progress you can measure.</p>
   </div>
-  <div class="hero-img" role="img" aria-label="The Ember Room studio entrance" style="background:#5C3D28 url('images/entrance.jpg') center/cover no-repeat"></div>
+  <div class="hero-img" role="img" aria-label="The Ember Room team together at the studio" style="background:#5C3D28 url('images/team.jpg') 30% 40%/cover no-repeat"></div>
 </div>
+
+<!-- QUESTION CARDS -->
+<section class="who" id="who">
+  <div class="inner">
+    <h2>Are you someone <em>who…</em></h2>
+    <div class="who-grid">
+      <div class="who-card">
+        <button class="who-q" type="button" aria-expanded="false" aria-controls="who-a0"><span>has never felt at home in a gym, or keeps starting and stopping?</span><i aria-hidden="true">+</i></button>
+        <div class="who-a" id="who-a0"><p>You'll have a coach guiding you from day one, and a plan built around your real week.</p><a href="programmes.html#individual">See Private Coaching →</a><button class="who-x" type="button" aria-label="Close this answer">×</button></div>
+      </div>
+      <div class="who-card">
+        <button class="who-q" type="button" aria-expanded="false" aria-controls="who-a1"><span>trains hard but has stopped seeing results?</span><i aria-hidden="true">+</i></button>
+        <div class="who-a" id="who-a1"><p>Whether you want to be leaner or stronger, we measure, adjust and move you forward.</p><a href="programmes.html#individual">See Private Coaching →</a><button class="who-x" type="button" aria-label="Close this answer">×</button></div>
+      </div>
+      <div class="who-card">
+        <button class="who-q" type="button" aria-expanded="false" aria-controls="who-a2"><span>does better with someone next to you?</span><i aria-hidden="true">+</i></button>
+        <div class="who-a" id="who-a2"><p>Two people, one coach, and a plan for each of you.</p><a href="programmes.html#couples">See Train Together →</a><button class="who-x" type="button" aria-label="Close this answer">×</button></div>
+      </div>
+      <div class="who-card">
+        <button class="who-q" type="button" aria-expanded="false" aria-controls="who-a3"><span>has a teenager who is serious about sport?</span><i aria-hidden="true">+</i></button>
+        <div class="who-a" id="who-a3"><p>Coaching for ages 13 to 18, built around their season.</p><a href="programmes.html#youth">See Young Athletes →</a><button class="who-x" type="button" aria-label="Close this answer">×</button></div>
+      </div>
+      <div class="who-card">
+        <button class="who-q" type="button" aria-expanded="false" aria-controls="who-a4"><span>is coming back from an injury, or is tired of aches holding you back?</span><i aria-hidden="true">+</i></button>
+        <div class="who-a" id="who-a4"><p>We look at how you move, start with what's safe and build from there. Your coach is yours alone, every session.</p><a href="programmes.html#rehab">See Guided Focus →</a><button class="who-x" type="button" aria-label="Close this answer">×</button></div>
+      </div>
+      <div class="who-card">
+        <button class="who-q" type="button" aria-expanded="false" aria-controls="who-a5"><span>wants to stay strong and independent as you get older?</span><i aria-hidden="true">+</i></button>
+        <div class="who-a" id="who-a5"><p>Strength and balance for everyday life, with a coach who is yours alone, every session.</p><a href="programmes.html#rehab">See Guided Focus →</a><button class="who-x" type="button" aria-label="Close this answer">×</button></div>
+      </div>
+    </div>
+    <div class="who-end"><p>Sound like you?</p><a href="#packages" class="btn btn-filled">Now find your programme</a><a href="#how" class="btn who-how">See how it works</a></div>
+  </div>
+</section>
+<script>
+(function(){
+  var cards=[].slice.call(document.querySelectorAll('.who-card'));
+  function set(c,open){c.classList.toggle('open',open);c.querySelector('.who-q').setAttribute('aria-expanded',open);}
+  cards.forEach(function(c){
+    c.querySelector('.who-q').addEventListener('click',function(){cards.forEach(function(o){set(o,o===c);});});
+    c.querySelector('.who-x').addEventListener('click',function(){set(c,false);c.querySelector('.who-q').focus();});
+  });
+})();
+</script>
 
 <div class="founding">
   <div class="pulse"></div>
-  <p><strong>Founding offer: up to 40% off</strong> · Pay by 31 December · Opening 2 January 2027 · <a href="founding.html" style="color:#E9A06A;text-decoration:none">See the founding offer →</a></p>
+  <p><strong>Early Bird Offer</strong> · One time only · Save up to 20% · Limited places · <a href="founding.html" style="color:#E9A06A;text-decoration:none">See early bird prices →</a></p>
 </div>
 <div class="lang">
   <p>Personal training in English &nbsp;·&nbsp; සිංහල &nbsp;·&nbsp; தமிழ்</p>
@@ -283,9 +359,9 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
 <div class="marquee-wrap" aria-hidden="true">
   <div class="marquee-track">
     <!-- first copy -->
-    <div class="marquee-item"><span>Personal Coaching</span><div class="marquee-dot"></div><span>Goal Mapping</span><div class="marquee-dot"></div><span>Body Composition</span><div class="marquee-dot"></div><span>Mobility Assessment</span><div class="marquee-dot"></div><span>Progress Tracking</span><div class="marquee-dot"></div><span>Strength &amp; Conditioning</span><div class="marquee-dot"></div><span>Cold Plunge Recovery</span><div class="marquee-dot"></div><span>Private Studio</span><div class="marquee-dot"></div><span>Youth &amp; Athletic</span><div class="marquee-dot"></div><span>Guided Rehab</span><div class="marquee-dot"></div><span>Train Together</span><div class="marquee-dot"></div><span>Expert Coaching</span><div class="marquee-dot"></div></div>
+    <div class="marquee-item"><span>Personal Coaching</span><div class="marquee-dot"></div><span>Goal Mapping</span><div class="marquee-dot"></div><span>Body Composition</span><div class="marquee-dot"></div><span>Mobility Assessment</span><div class="marquee-dot"></div><span>Progress Tracking</span><div class="marquee-dot"></div><span>Strength &amp; Conditioning</span><div class="marquee-dot"></div><span>Ice Baths Coming Soon</span><div class="marquee-dot"></div><span>Private Studio</span><div class="marquee-dot"></div><span>Youth &amp; Athletic</span><div class="marquee-dot"></div><span>Guided Rehab</span><div class="marquee-dot"></div><span>Train Together</span><div class="marquee-dot"></div><span>Expert Coaching</span><div class="marquee-dot"></div></div>
     <!-- duplicate for seamless loop -->
-    <div class="marquee-item"><span>Personal Coaching</span><div class="marquee-dot"></div><span>Goal Mapping</span><div class="marquee-dot"></div><span>Body Composition</span><div class="marquee-dot"></div><span>Mobility Assessment</span><div class="marquee-dot"></div><span>Progress Tracking</span><div class="marquee-dot"></div><span>Strength &amp; Conditioning</span><div class="marquee-dot"></div><span>Cold Plunge Recovery</span><div class="marquee-dot"></div><span>Private Studio</span><div class="marquee-dot"></div><span>Youth &amp; Athletic</span><div class="marquee-dot"></div><span>Guided Rehab</span><div class="marquee-dot"></div><span>Train Together</span><div class="marquee-dot"></div><span>Expert Coaching</span><div class="marquee-dot"></div></div>
+    <div class="marquee-item"><span>Personal Coaching</span><div class="marquee-dot"></div><span>Goal Mapping</span><div class="marquee-dot"></div><span>Body Composition</span><div class="marquee-dot"></div><span>Mobility Assessment</span><div class="marquee-dot"></div><span>Progress Tracking</span><div class="marquee-dot"></div><span>Strength &amp; Conditioning</span><div class="marquee-dot"></div><span>Ice Baths Coming Soon</span><div class="marquee-dot"></div><span>Private Studio</span><div class="marquee-dot"></div><span>Youth &amp; Athletic</span><div class="marquee-dot"></div><span>Guided Rehab</span><div class="marquee-dot"></div><span>Train Together</span><div class="marquee-dot"></div><span>Expert Coaching</span><div class="marquee-dot"></div></div>
   </div>
 </div>
 
@@ -294,30 +370,12 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
   <div class="inner">
     <p class="eyebrow">What we are</p>
     <h2>A high-end boutique <em>fitness</em> experience</h2>
-    <div class="what-grid">
-      <div class="body-text">
-        <p>From day one at Ember Room, your coach is with you: a focused approach, SMART goals, and a programme built to last. We consider more than just what you lift: your external and internal health, your daily behaviours, and your routines all shape the work.</p>
-        <p>Through a multidisciplinary approach to movement, we help you discover what truly works for your body, and empower you to own it.</p>
+    <div class="chunks four">
+        <div class="chunk"><h3>Guided from day one</h3><p>A coach to guide you, clear goals, and a plan that adapts with you.</p></div>
+        <div class="chunk"><h3>Your whole self</h3><p>Your health, your habits and your daily routine all shape the work.</p></div>
+        <div class="chunk"><h3>Many ways to move</h3><p>A varied, evidence-based approach to find what works for your body.</p></div>
+        <div class="chunk"><h3>Expert coaches</h3><p>Lead coaches certified through ACE and NASM, trained to coach every age and level.</p></div>
       </div>
-      <div class="pillars">
-        <div class="pillar">
-          <p class="p-label">Guided from day one</p>
-          <p>A focused coach, SMART goals, and a plan that adapts with you.</p>
-        </div>
-        <div class="pillar">
-          <p class="p-label">Your whole self</p>
-          <p>Internal and external health, daily routines, and behaviours. All considered.</p>
-        </div>
-        <div class="pillar">
-          <p class="p-label">Multidisciplinary movement</p>
-          <p>A varied, evidence-based approach to help you find what works for your body.</p>
-        </div>
-        <div class="pillar">
-          <p class="p-label">Expert coaches</p>
-          <p>Our lead coaches are certified through ACE and NASM, and the whole team is trained to coach people of every age and fitness level.</p>
-        </div>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -327,105 +385,71 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
     <p class="eyebrow">The process</p>
     <h2>Purposefully curated from the <em>start</em></h2>
 
-    <!-- JOURNEY INFOGRAPHIC -->
+    <!-- OPEN INFINITY JOURNEY: same line as the logo, one stroke with a start and an open end -->
     <div class="journey-wrap">
-      <svg class="journey-svg" viewBox="0 0 560 460" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Ember Room client journey">
-        <!-- Track -->
-        <circle cx="280" cy="230" r="130" stroke="#C8B8A8" stroke-width="1.5" stroke-dasharray="5 8"/>
-        <!-- Centre logo (src injected via JS from nav img) -->
+      <svg class="journey-svg" viewBox="0 0 1000 490" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <defs>
-          <radialGradient id="ember-glow" cx="50%" cy="50%" r="50%">
-            <stop offset="0%" stop-color="#E8843F" stop-opacity=".9"/>
-            <stop offset="50%" stop-color="#C85A12" stop-opacity=".38"/>
-            <stop offset="100%" stop-color="#C85A12" stop-opacity="0"/>
-          </radialGradient>
+          <radialGradient id="ember-glow"><stop offset="0%" stop-color="#E8843F" stop-opacity=".55"/><stop offset="55%" stop-color="#C85A12" stop-opacity=".18"/><stop offset="100%" stop-color="#C85A12" stop-opacity="0"/></radialGradient>
         </defs>
-        <circle class="ember-glow" cx="280" cy="230" r="115" fill="url(#ember-glow)"/>
-        <circle cx="280" cy="230" r="62" fill="#F5F0EB" stroke="#C85A12" stroke-opacity=".35" stroke-width="1"/>
-        <image id="journey-logo" x="222" y="204" width="116" height="52" href="images/logo.png"/>
-        <!-- Orbiting dot (starts at top node, rotates around centre 280,230) -->
-        <g class="orb">
-          <circle cx="280" cy="100" r="6" fill="#C85A12"/>
-          <circle cx="280" cy="100" r="11" fill="#C85A12" opacity="0.18"/>
-        </g>
-        <!-- NODE 1 — Discovery Session (280, 100) -->
-        <circle class="jn-glow jn1" cx="280" cy="100" r="30" fill="#C85A12" opacity="0"/>
-        <circle cx="280" cy="100" r="22" fill="#F5F0EB" stroke="#C85A12" stroke-width="1.5"/>
-        <text x="280" y="95" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="8" font-weight="500" letter-spacing="1.5" fill="#C85A12">01</text>
-        <g transform="translate(280,107)" stroke="#C85A12" stroke-width="1.1" stroke-linejoin="round" fill="none">
-          <path d="M-5,-4 h10 a1.3,1.3 0 0 1 1.3,1.3 v4.2 a1.3,1.3 0 0 1 -1.3,1.3 h-3.8 l-2,2.3 v-2.3 h-4.2 a1.3,1.3 0 0 1 -1.3,-1.3 v-4.2 a1.3,1.3 0 0 1 1.3,-1.3 z"/>
-        </g>
-        <text x="280" y="42" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="9.5" font-weight="500" letter-spacing="2" fill="#2A1A12">DISCOVERY</text>
-        <text x="280" y="58" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="9" font-weight="400" letter-spacing="0.5" fill="#7A6B62">Session</text>
-        <!-- NODE 2 — Your Programme (404, 190) -->
-        <circle class="jn-glow jn2" cx="404" cy="190" r="30" fill="#C85A12" opacity="0"/>
-        <circle cx="404" cy="190" r="22" fill="#F5F0EB" stroke="#C85A12" stroke-width="1.5"/>
-        <text x="404" y="185" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="8" font-weight="500" letter-spacing="1.5" fill="#C85A12">02</text>
-        <g transform="translate(404,197)" stroke="#C85A12" stroke-linecap="round" stroke-linejoin="round" fill="none">
-          <path d="M-5,-7 h7 l3,3 v11 h-10 z M2,-7 v3 h3" stroke-width="1.1"/>
-          <line x1="-3" y1="0" x2="3" y2="0" stroke-width="1"/>
-          <line x1="-3" y1="3" x2="3" y2="3" stroke-width="1"/>
-          <line x1="-3" y1="6" x2="1" y2="6" stroke-width="1"/>
-        </g>
-        <text x="434" y="177" text-anchor="start" font-family="DM Sans,sans-serif" font-size="9.5" font-weight="500" letter-spacing="2" fill="#2A1A12">YOUR</text>
-        <text x="434" y="193" text-anchor="start" font-family="DM Sans,sans-serif" font-size="9" font-weight="400" letter-spacing="0.5" fill="#7A6B62">Programme</text>
-        <!-- NODE 3 — Coached Sessions (356, 335) -->
-        <circle class="jn-glow jn3" cx="356" cy="335" r="30" fill="#C85A12" opacity="0"/>
-        <circle cx="356" cy="335" r="22" fill="#F5F0EB" stroke="#C85A12" stroke-width="1.5"/>
-        <text x="356" y="330" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="8" font-weight="500" letter-spacing="1.5" fill="#C85A12">03</text>
-        <g transform="translate(356,342)" stroke="#C85A12" stroke-linecap="round" fill="none">
-          <line x1="-7" y1="0" x2="7" y2="0" stroke-width="1.1"/>
-          <line x1="-7" y1="-3" x2="-7" y2="3" stroke-width="3"/>
-          <line x1="7" y1="-3" x2="7" y2="3" stroke-width="3"/>
-          <line x1="-4" y1="-2" x2="-4" y2="2" stroke-width="1.7"/>
-          <line x1="4" y1="-2" x2="4" y2="2" stroke-width="1.7"/>
-        </g>
-        <text x="386" y="362" text-anchor="start" font-family="DM Sans,sans-serif" font-size="9.5" font-weight="500" letter-spacing="2" fill="#2A1A12">COACHED</text>
-        <text x="386" y="378" text-anchor="start" font-family="DM Sans,sans-serif" font-size="9" font-weight="400" letter-spacing="0.5" fill="#7A6B62">Sessions</text>
-        <!-- NODE 4 — Track Progress (204, 335) -->
-        <circle class="jn-glow jn4" cx="204" cy="335" r="30" fill="#C85A12" opacity="0"/>
-        <circle cx="204" cy="335" r="22" fill="#F5F0EB" stroke="#C85A12" stroke-width="1.5"/>
-        <text x="204" y="330" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="8" font-weight="500" letter-spacing="1.5" fill="#C85A12">04</text>
-        <g transform="translate(204,342)" stroke="#C85A12" stroke-linecap="round" fill="none">
-          <line x1="-5" y1="5" x2="-5" y2="1" stroke-width="3"/>
-          <line x1="0" y1="5" x2="0" y2="-2" stroke-width="3"/>
-          <line x1="5" y1="5" x2="5" y2="-6" stroke-width="3"/>
-        </g>
-        <text x="174" y="362" text-anchor="end" font-family="DM Sans,sans-serif" font-size="9.5" font-weight="500" letter-spacing="2" fill="#2A1A12">TRACK</text>
-        <text x="174" y="378" text-anchor="end" font-family="DM Sans,sans-serif" font-size="9" font-weight="400" letter-spacing="0.5" fill="#7A6B62">Progress</text>
-        <!-- NODE 5 — Sustainable Fitness (156, 190) -->
-        <circle class="jn-glow jn5" cx="156" cy="190" r="30" fill="#C85A12" opacity="0"/>
-        <circle cx="156" cy="190" r="22" fill="#F5F0EB" stroke="#C85A12" stroke-width="1.5"/>
-        <text x="156" y="185" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="8" font-weight="500" letter-spacing="1.5" fill="#C85A12">05</text>
-        <g transform="translate(156,197)" stroke="#C85A12" stroke-linecap="round" fill="none">
-          <path d="M0,6 C-8,2 -8,-7 0,-8 C8,-7 8,2 0,6 Z" stroke-width="1.1"/>
-          <line x1="0" y1="6" x2="0" y2="-1" stroke-width="1"/>
-        </g>
-        <text x="126" y="177" text-anchor="end" font-family="DM Sans,sans-serif" font-size="9.5" font-weight="500" letter-spacing="2" fill="#2A1A12">SUSTAINABLE</text>
-        <text x="126" y="193" text-anchor="end" font-family="DM Sans,sans-serif" font-size="9" font-weight="400" letter-spacing="0.5" fill="#7A6B62">Fitness</text>
+        <circle class="ember-glow" cx="500" cy="250" r="190" fill="url(#ember-glow)"/>
+        <path d="M477 325A150 150 0 1 1 347 100C430 100 478 190 500 250S570 400 653 400A150 150 0 1 0 523 175" stroke="#C8B8A8" stroke-width="7" stroke-linecap="round"/>
+        <path id="j-line" d="M477 325A150 150 0 1 1 347 100C430 100 478 190 500 250S570 400 653 400A150 150 0 1 0 523 175" stroke="#C85A12" stroke-width="7" stroke-linecap="round"/>
+        <g class="j-note" text-anchor="middle"><text x="347" y="246">Built</text><text x="347" y="274">around you</text><text x="653" y="246">Every 10 to</text><text x="653" y="274">15 sessions</text></g>
+        <g id="j-dot"><circle r="15" fill="#E8843F" opacity=".3"/><circle r="8" fill="#E8843F"/></g>
+        <g class="j-node" data-x="477" data-y="325"><circle class="j-halo" cx="477" cy="325" r="38"/><circle class="j-ring" cx="477" cy="325" r="27"/><text class="j-num" x="477" y="318" text-anchor="middle">01</text><g class="j-ic" transform="translate(477 334)"><path d="M-6-5H6A1.500 1.500 0 0 1 7.500-3.500V2A1.500 1.500 0 0 1 6 3.500H1L-2 6.500V3.500H-6A1.500 1.500 0 0 1-7.500 2V-3.500A1.500 1.500 0 0 1-6-5z"/></g><g class="j-label" text-anchor="middle"><text class="j-h" x="490" y="384">DISCOVERY</text><text class="j-s" x="490" y="403">Session</text></g></g>
+        <g class="j-node" data-x="197" data-y="250"><circle class="j-halo" cx="197" cy="250" r="38"/><circle class="j-ring" cx="197" cy="250" r="27"/><text class="j-num" x="197" y="243" text-anchor="middle">02</text><g class="j-ic" transform="translate(197 259)"><path d="M-5.500-7H2.500L6-3.500V7H-5.500zM-2.500-1H3M-2.500 2.500H3"/></g><g class="j-label" text-anchor="end"><text class="j-h" x="156" y="246">YOUR</text><text class="j-s" x="156" y="265">Programme</text></g></g>
+        <g class="j-node" data-x="347" data-y="100"><circle class="j-halo" cx="347" cy="100" r="38"/><circle class="j-ring" cx="347" cy="100" r="27"/><text class="j-num" x="347" y="93" text-anchor="middle">03</text><g class="j-ic" transform="translate(347 109)"><path d="M-4 0H4M-5-4V4M5-4V4M-8-2.500V2.500M8-2.500V2.500"/></g><g class="j-label" text-anchor="middle"><text class="j-h" x="347" y="38">COACHED</text><text class="j-s" x="347" y="57">Sessions</text></g></g>
+        <g class="j-node" data-x="653" data-y="400"><circle class="j-halo" cx="653" cy="400" r="38"/><circle class="j-ring" cx="653" cy="400" r="27"/><text class="j-num" x="653" y="393" text-anchor="middle">04</text><g class="j-ic" transform="translate(653 409)"><path d="M-7 6.500V2M-2.300 6.500V-1M2.300 6.500V-3.500M7 6.500V-7"/></g><g class="j-label" text-anchor="middle"><text class="j-h" x="653" y="452">RECALIBRATION</text><text class="j-s" x="653" y="471">We measure again</text></g></g>
+        <g class="j-node" data-x="803" data-y="250"><circle class="j-halo" cx="803" cy="250" r="38"/><circle class="j-ring" cx="803" cy="250" r="27"/><text class="j-num" x="803" y="243" text-anchor="middle">05</text><g class="j-ic" transform="translate(803 259)"><path d="M-8-4H0M4-4H8M-8 4H-4M0 4H8"/><circle cx="2" cy="-4" r="2"/><circle cx="-2" cy="4" r="2"/></g><g class="j-label" text-anchor="start"><text class="j-h" x="844" y="246">ADJUSTMENT</text><text class="j-s" x="844" y="265">To your programme</text></g></g>
+        <g class="j-node" data-x="523" data-y="175"><circle class="j-halo" cx="523" cy="175" r="38"/><circle class="j-ring" cx="523" cy="175" r="27"/><text class="j-num" x="523" y="168" text-anchor="middle">06</text><g class="j-ic" transform="translate(523 184)"><path d="M0 7V-7M-5.500-1.500L0-7l5.500 5.500"/></g><g class="j-label" text-anchor="middle"><text class="j-h" x="512" y="102">INDEPENDENCE</text><text class="j-s" x="512" y="121">Yours for life</text></g></g>
       </svg>
+      <p class="j-now" id="j-now" aria-hidden="true"></p>
     </div>
 
     <div class="steps">
       <div class="step">
         <div class="step-n">01</div>
         <p class="step-title">Discovery Session</p>
-        <p>We start by listening: your goals, your routine, your history, and what has and hasn't worked for you before. Then a mobility assessment, body composition measurement and more, so we set goals together, grounded in real data.</p>
+        <p>We <span class="hl">listen first</span>, then check how you move and measure where you are today.</p>
       </div>
       <div class="step">
         <div class="step-n">02</div>
         <p class="step-title">Your Programme</p>
-        <p>Your coach designs a programme built around what the assessment tells us and what you've shared. Not a template — a plan that is entirely yours.</p>
+        <p>A plan made for you from your results. <span class="hl">Never a template</span>.</p>
       </div>
       <div class="step">
         <div class="step-n">03</div>
         <p class="step-title">Coached Sessions</p>
-        <p>Every session is guided and logged in the Ember Room app: sets, reps, weights, notes. Continuous checkpoints and real data show you exactly how far you've come.</p>
+        <p>Your coach <span class="hl">guides every session</span>, and logs your sets, reps and weights.</p>
       </div>
       <div class="step">
         <div class="step-n">04</div>
-        <p class="step-title">Sustainable Fitness</p>
-        <p>As you grow, your programme evolves. The goal is to give you knowledge, strength, and confidence that lasts — a sustainable practice you own for life.</p>
+        <p class="step-title">Recalibration</p>
+        <p>Every 10 to 15 sessions we <span class="hl">measure again</span> and compare with where you started.</p>
+      </div>
+      <div class="step">
+        <div class="step-n">05</div>
+        <p class="step-title">Programme Adjustment</p>
+        <p>Your plan <span class="hl">changes as you change</span>: new targets, new exercises, the right next step.</p>
+      </div>
+      <div class="step">
+        <div class="step-n">06</div>
+        <p class="step-title">Independence</p>
+        <p>You build knowledge, strength and confidence that are <span class="hl">yours for life</span>.</p>
+      </div>
+    </div>
+
+    <div class="disc" id="discovery">
+      <h3>Inside a <em>Discovery Session</em></h3>
+      <div class="disc-main">
+        <figure><img src="images/discovery-conversation.jpg" alt="Two coaches talking with a client in the assessment room" loading="lazy"><figcaption>First, a conversation about you, your body and your goals.</figcaption></figure>
+        <figure><img src="images/discovery-assessment.jpg" alt="Two coaches assessing a client on the treatment table" loading="lazy"><figcaption>Then we look closely at how you move.</figcaption></figure>
+      </div>
+      <div class="disc-row">
+        <img src="images/discovery-arm.jpg" alt="Measuring the range of an arm with a digital angle ruler" loading="lazy" style="object-position:60% center">
+        <img src="images/discovery-knee.jpg" alt="A coach measuring knee movement" loading="lazy" style="object-position:center 60%">
+        <img src="images/discovery-squat.jpg" alt="Close-up of a deep squat" loading="lazy" style="object-position:center 70%">
+        <img src="images/discovery-shoulder.jpg" alt="A client reaching overhead on the treatment table" loading="lazy" style="object-position:center 60%">
       </div>
     </div>
   </div>
@@ -439,55 +463,55 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
     <div class="pkg-grid">
 
       <div class="pkg">
-        <div class="pkg-img" role="img" aria-label="Strength training area" style="background:#5C3D28 url('images/main-left.jpg') center/cover no-repeat"></div>
+        <div class="pkg-img" role="img" aria-label="A coach dropping a tennis ball into a client’s open hand" style="background:#5C3D28 url('images/fit-private.jpg') center 40%/cover no-repeat"></div>
         <span class="pkg-tag">Individual</span>
-        <p class="pkg-name">One-on-one coaching</p>
-        <p class="pkg-desc">Private sessions built entirely around you — your goals, your body, your schedule. Programmes run from 10 sessions to a full year, with a dedicated coach who designs every session with purpose. We recommend at least two sessions a week.</p>
+        <p class="pkg-name">Private coaching</p>
+        <p class="pkg-desc">Sessions built around you, <span class="hl">from 10 sessions to a full year</span>.</p>
         <ul class="pkg-list">
           <li>Initial discovery session &amp; assessment</li>
-          <li>Custom programme design</li>
-          <li>Dedicated coach, every session</li>
+          <li>Coach-led, every session</li>
           <li>Progress tracked in the Ember Room app</li>
         </ul>
         <a href="programmes.html#individual" class="pkg-btn">See packages</a>
       </div>
 
       <div class="pkg">
-        <div class="pkg-img" role="img" aria-label="Functional training wall" style="background:#5C3D28 url('images/main-right.jpg') center/cover no-repeat"></div>
+        <div class="pkg-img" role="img" aria-label="Two people lifting kettlebells side by side" style="background:#5C3D28 url('images/fit-together.jpg') center 30%/cover no-repeat"></div>
         <span class="pkg-tag">Couples</span>
         <p class="pkg-name">Train together</p>
-        <p class="pkg-desc">Two people, one coach. Each person begins with their own individual Discovery Session, so the programme serves both of you, separately and together.</p>
+        <p class="pkg-desc"><span class="hl">Two people, one coach</span>, and a separate plan for each of you.</p>
         <ul class="pkg-list">
           <li>Individual assessments for both</li>
           <li>Complementary yet personal programmes</li>
-          <li>Shared motivation, individual attention</li>
           <li>Flexible scheduling</li>
         </ul>
         <a href="programmes.html#couples" class="pkg-btn">See packages</a>
       </div>
 
       <div class="pkg">
-        <div class="pkg-img" role="img" aria-label="Main training floor" style="background:#5C3D28 url('images/main-floor.jpg') center/cover no-repeat"></div>
+        <div class="pkg-img" role="img" aria-label="An athlete’s feet moving through an agility ladder" style="background:#5C3D28 url('images/fit-youth.jpg') center 60%/cover no-repeat"></div>
         <span class="pkg-tag">Youth &amp; Athletic</span>
         <p class="pkg-name">Young athletes</p>
-        <p class="pkg-desc">Specialist coaching for athletes aged 13 to 18. We review your sport, your season, and your physical baseline before a single session is designed.</p>
+        <p class="pkg-desc">Coaching for athletes <span class="hl">aged 13 to 18</span>, built around their sport and season.</p>
         <ul class="pkg-list">
           <li>Age-appropriate programming</li>
           <li>Athletic performance focus</li>
           <li>Sport-specific conditioning reviewed per season</li>
-          <li>Thorough initial assessment</li>
         </ul>
         <a href="programmes.html#youth" class="pkg-btn">See packages</a>
       </div>
 
       <div class="pkg">
-        <div class="pkg-img" role="img" aria-label="Ice bath recovery area" style="background:#5C3D28 url('images/ice-bath.jpg') center/cover no-repeat"></div>
+        <div class="pkg-duo">
+          <div class="pkg-img" role="img" aria-label="A coach guiding an older client lifting a light dumbbell" style="background:#5C3D28 url('images/fit-senior.jpg') 48% center/cover no-repeat"></div>
+          <div class="pkg-img" role="img" aria-label="A taped ankle stretching with a resistance band" style="background:#5C3D28 url('images/fit-rehab.jpg') 100% center/cover no-repeat"></div>
+        </div>
         <span class="pkg-tag">Guided Focus</span>
         <p class="pkg-name">Senior fitness &amp; rehab</p>
-        <p class="pkg-desc">Careful, attentive coaching for seniors who want to stay strong and independent, and for anyone returning from injury, surgery or chronic pain. Every session is adapted to your pace and your health history.</p>
+        <p class="pkg-desc">Careful coaching for <span class="hl">seniors</span> and anyone <span class="hl">returning from injury</span>, at your pace.</p>
         <ul class="pkg-list">
+          <li>One coach, just for you, guaranteed</li>
           <li>Coaches experienced with senior clients</li>
-          <li>Strength, balance and mobility for everyday life</li>
           <li>Gradual progression, only when you're ready</li>
           <li>Works alongside your physio or doctor when needed</li>
         </ul>
@@ -506,31 +530,46 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
       <p class="eyebrow" style="color:rgba(245,240,235,.4)">The space</p>
       <h2>Inside <em>Ember Room</em></h2>
     </div>
-    <p>A private studio in Colombo built for focused, distraction-free coaching.</p>
+    <p>A private studio in Colombo built for calm, focused coaching.</p>
   </div>
   <div class="gallery-scroll" id="galleryScroll">
     <div class="gallery-card">
-      <div class="gc-bg" style="background:#3D2215 url('images/main-floor.jpg') center/cover no-repeat"></div>
+      <div class="gc-bg" style="background:#3D2215 url('images/venue-rack.jpg') center/cover no-repeat"></div>
       <div class="gc-overlay"></div>
       <div class="gc-label"><div class="gc-tag">Training floor</div><div class="gc-title">Main Training Space</div></div>
     </div>
     <div class="gallery-card">
-      <div class="gc-bg" style="background:#3D2215 url('images/ice-bath-wall.jpg') center/cover no-repeat"></div>
+      <div class="gc-bg" style="background:#3D2215 url('images/venue-free-weights.jpg') center/cover no-repeat"></div>
       <div class="gc-overlay"></div>
-      <div class="gc-label"><div class="gc-tag">Recovery</div><div class="gc-title">Ice Bath &amp; Cold Plunge</div></div>
+      <div class="gc-label"><div class="gc-tag">Strength</div><div class="gc-title">Free Weights</div></div>
     </div>
     <div class="gallery-card">
-      <div class="gc-bg" style="background:#3D2215 url('images/cardio.jpg') center/cover no-repeat"></div>
+      <div class="gc-bg" style="background:#3D2215 url('images/venue-machines.jpg') center/cover no-repeat"></div>
       <div class="gc-overlay"></div>
-      <div class="gc-label"><div class="gc-tag">Cardio</div><div class="gc-title">Cardio Room</div></div>
+      <div class="gc-label"><div class="gc-tag">Strength</div><div class="gc-title">Machines</div></div>
     </div>
     <div class="gallery-card">
-      <div class="gc-bg" style="background:#3D2215 url('images/reception.jpg') center/cover no-repeat"></div>
+      <div class="gc-bg" style="background:#3D2215 url('images/venue-kettlebells.jpg') center/cover no-repeat"></div>
+      <div class="gc-overlay"></div>
+      <div class="gc-label"><div class="gc-tag">Conditioning</div><div class="gc-title">Kettlebells &amp; Ski Erg</div></div>
+    </div>
+    <div class="gallery-card">
+      <div class="gc-bg" style="background:#3D2215 url('images/venue-cardio.jpg') center/cover no-repeat"></div>
+      <div class="gc-overlay"></div>
+      <div class="gc-label"><div class="gc-tag">Cardio</div><div class="gc-title">Rower &amp; Treadmill</div></div>
+    </div>
+    <div class="gallery-card">
+      <div class="gc-bg" style="background:#3D2215 url('images/venue-mobility.jpg') 72% center/cover no-repeat"></div>
+      <div class="gc-overlay"></div>
+      <div class="gc-label"><div class="gc-tag">Mobility</div><div class="gc-title">Mobility Corner</div></div>
+    </div>
+    <div class="gallery-card">
+      <div class="gc-bg" style="background:#3D2215 url('images/studio-arches.jpg') 60% center/cover no-repeat"></div>
       <div class="gc-overlay"></div>
       <div class="gc-label"><div class="gc-tag">Consultation</div><div class="gc-title">Assessment &amp; Discovery</div></div>
     </div>
     <div class="gallery-card">
-      <div class="gc-bg" style="background:#3D2215 url('images/changing.jpg') center/cover no-repeat"></div>
+      <div class="gc-bg" style="background:#3D2215 url('images/venue-changing.jpg') 35% center/cover no-repeat"></div>
       <div class="gc-overlay"></div>
       <div class="gc-label"><div class="gc-tag">Facilities</div><div class="gc-title">Changing Rooms</div></div>
     </div>
@@ -546,29 +585,19 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
       <div class="stat-label">Programme types</div>
     </div>
     <div class="stat-item" style="transition-delay:.12s">
-      <div class="stat-num">1<sup>:1</sup></div>
-      <div class="stat-label">Every session</div>
+      <div class="stat-num">3</div>
+      <div class="stat-label">Coaching languages</div>
     </div>
     <div class="stat-item" style="transition-delay:.24s">
-      <div class="stat-num" id="statSpots" data-target="9">0</div>
-      <div class="stat-label" id="statSpotsLabel">Founding spots left</div>
+      <div class="stat-num">20<sup>%</sup></div>
+      <div class="stat-label">Top early bird saving</div>
     </div>
     <div class="stat-item" style="transition-delay:.36s">
       <div class="stat-num" data-target="100">0<sup>%</sup></div>
-      <div class="stat-label">Personal attention</div>
+      <div class="stat-label">Personalised plans</div>
     </div>
   </div>
 </div>
-
-<script src="spots.js"></script>
-<script>
-(function(){
-  if (typeof FOUNDING_SPOTS_TOTAL === "undefined") return;
-  var left = Math.max(0, FOUNDING_SPOTS_TOTAL - FOUNDING_SPOTS_TAKEN);
-  document.getElementById("statSpots").setAttribute("data-target", left);
-  if (left === 0) document.getElementById("statSpotsLabel").textContent = "Founding spots: all taken";
-})();
-</script>
 
 <!-- APP SECTION — gray -->
 <section class="app-sec" id="app">
@@ -577,12 +606,12 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
       <div>
         <p class="eyebrow">The Ember Room App</p>
         <h2>Your progress, always with <em>you</em></h2>
-        <p class="body-text">Every session your coach logs lives in your app: exercises, sets, reps, and weight. Your mobility and assessment data from day one is there too. As you grow, you can see exactly how far you've come, in numbers that mean something.</p>
+        <p class="body-text">Every session, weight and result in one place, so you can <span class="hl">see how far you've come</span>.</p>
         <div class="ai-chip">
           <span class="ai-chip-dot"></span>
           AI Coaching Insights — coming soon
         </div>
-        <p class="app-note"><strong>Now in development.</strong> We're building the app alongside the studio. Founding members will be the first to use it, with features rolling out in stages through 2027.</p>
+        <p class="app-note"><strong>Now in development.</strong> Founding members will use it first, with features arriving through 2027.</p>
       </div>
       <div>
         <div class="app-tiles">
@@ -591,28 +620,28 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
             </div>
             <p class="app-tile-title">Session Log</p>
-            <p>Every coached session recorded in detail: exercises, sets, reps, and weight, from day one.</p>
+            <p>Exercises, sets, reps and weights, from day one.</p>
           </div>
           <div class="app-tile">
             <div class="app-tile-icon">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
             </div>
             <p class="app-tile-title">Progress Tracking</p>
-            <p>Your journey visualised over time: stats, milestones, and achievements that show the real work.</p>
+            <p>Your stats and milestones over time.</p>
           </div>
           <div class="app-tile">
             <div class="app-tile-icon">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
             </div>
             <p class="app-tile-title">Booking</p>
-            <p>Schedule and manage your sessions from your phone, with your coach's availability in real time.</p>
+            <p>Book and manage sessions from your phone.</p>
           </div>
           <div class="app-tile">
             <div class="app-tile-icon">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
             </div>
             <p class="app-tile-title">Assessment Dashboard</p>
-            <p>Your mobility and fitness data from your discovery session, displayed clearly so improvements are visible.</p>
+            <p>Your Discovery Session results, easy to read.</p>
           </div>
         </div>
       </div>
@@ -620,12 +649,11 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
   </div>
 </section>
 
-<!-- STUDIO — ivory -->
 <!-- CTA -->
 <section class="cta" id="contact">
   <div class="inner">
     <h2>Your first step is a <em>conversation</em><br>— and a discovery</h2>
-    <p>You know your routine and your body better than anyone, so we start by listening. Together we look at what has worked for you and what hasn't, take your measurements, and set goals that fit your life before a single session is planned.</p>
+    <p>Tell us what has worked for you and what hasn't. We'll plan the rest together.</p>
     <a href="https://wa.me/94771878772" class="btn btn-filled" target="_blank" rel="noopener">WhatsApp us to get started →</a>
   </div>
 </section>
@@ -651,7 +679,7 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
         <h4>Connect</h4>
         <ul>
           <li><a href="https://wa.me/94771878772" target="_blank" rel="noopener">WhatsApp</a></li>
-          <li><a href="mailto:emberroomlk@gmail.com">Email us</a></li>
+          <li><a href="mailto:team@emberroom.fitness">Email us</a></li>
           <li><a href="https://www.instagram.com/emberroomlk/" target="_blank" rel="noopener">Instagram</a></li>
           <li><a href="https://ember-room-app.onrender.com/" target="_blank" rel="noopener">Member login</a></li>
         </ul>
@@ -659,15 +687,33 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
     </div>
     <div class="f-bottom">
       <span>© 2026 Ember Room (Pvt) Ltd · Colombo, Sri Lanka</span>
+      <span><a href="terms.html" class="f-terms">Terms &amp; Conditions</a></span>
       <span>Designed with intention.</span>
     </div>
   </div>
 </footer>
 <script>
 (function(){
-  var src = (document.querySelector('.nav-logo img')||{}).src;
-  var el = document.getElementById('journey-logo');
-  if(src && el) el.setAttribute('href', src);
+  /* The ember travels the open infinity, lighting each step as it passes */
+  var line=document.getElementById('j-line'),dot=document.getElementById('j-dot'),svg=line.ownerSVGElement;
+  var nodes=[].slice.call(svg.querySelectorAll('.j-node')),cards=document.querySelectorAll('#how .step'),name=document.getElementById('j-now');
+  var L=line.getTotalLength(),at=nodes.map(function(n){
+    var best=0,d=1e9;for(var s=0;s<=L;s+=4){var p=line.getPointAtLength(s),e=Math.hypot(p.x-n.dataset.x,p.y-n.dataset.y);if(e<d){d=e;best=s;}}return best;});
+  at[0]=0;at[at.length-1]=L;
+  line.style.strokeDasharray=L+' '+L;
+  var REST=1500,MOVE=1700,n=at.length,TOTAL=n*REST+(n-1)*MOVE+900,t=0,last=0,shown=-1,seen=false;
+  function draw(){
+    var k=Math.min(n-1,Math.floor(t/(REST+MOVE))),f=Math.max(0,Math.min(1,(t-k*(REST+MOVE)-REST)/MOVE));
+    if(k===n-1)f=0;
+    f=f<.5?2*f*f:1-2*(1-f)*(1-f);
+    var s=at[k]+(k<n-1?(at[k+1]-at[k])*f:0),p=line.getPointAtLength(s);
+    line.style.strokeDashoffset=L-s;
+    dot.setAttribute('transform','translate('+p.x+' '+p.y+')');
+    if(k!==shown){shown=k;name.textContent=cards[k].querySelector('.step-title').textContent;nodes.forEach(function(e,i){e.classList.toggle('done',i<=k);e.classList.toggle('now',i===k);cards[i].classList.toggle('now',i===k);});}
+  }
+  function tick(now){if(!seen)return;t=(t+Math.min(100,now-last))%TOTAL;last=now;draw();requestAnimationFrame(tick);}
+  draw();
+  new IntersectionObserver(function(e){var v=e[0].isIntersecting;if(v&&!seen){seen=true;last=performance.now();requestAnimationFrame(tick);}else if(!v)seen=false;}).observe(document.getElementById('how'));
 })();
 
 /* --- Stat counters --- */
@@ -712,3 +758,4 @@ document.querySelectorAll('.stat-item').forEach(function(el){ statsObs.observe(e
   el.addEventListener('mousemove', function(e){ if(!down) return; e.preventDefault(); var x=e.pageX-el.offsetLeft; el.scrollLeft=scrollLeft-(x-startX)*1.2; });
 })();
 </script>
+<script src="menu.js"></script>

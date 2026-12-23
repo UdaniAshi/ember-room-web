@@ -204,6 +204,13 @@ section{padding:5.5rem 2.5rem}
 .edu-desc{font-size:.78rem;color:var(--text-2);margin-top:.15rem}
 
 /* ─── THE SPACE ─── */
+.ew-photos{display:grid;gap:1.2rem;margin-top:3.5rem}
+.ew-photos img{display:block;width:100%;height:100%;object-fit:cover}
+.ew-photos.two{grid-template-columns:2fr 1fr;height:440px}
+.ew-photos.two img{height:440px}
+.ew-photos.three{grid-template-columns:repeat(3,1fr)}
+.ew-photos.three img{aspect-ratio:4/5}
+@media(max-width:600px){.ew-photos{gap:.8rem;margin-top:2.5rem}.ew-photos.two{grid-template-columns:1fr;height:auto}.ew-photos.two img{height:auto;aspect-ratio:4/3}.ew-photos.three{grid-template-columns:1fr 1fr}.ew-photos.three img:first-child{grid-column:1/-1;aspect-ratio:3/2}}
 .ew-space{background:var(--carbon);text-align:center}
 .ew-space h2{color:#F5F0EB;margin-inline:auto;max-width:18ch}
 .ew-space h2 em{color:var(--amber)}
@@ -259,13 +266,14 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
   .dim-card.open .dim-body{padding:0 1.2rem 1.4rem}
 }
 </style>
+<link rel="stylesheet" href="chunks.css">
 
 <nav>
   <a href="index.html" class="nav-logo"><img alt="Ember Room" src="images/logo.png" alt="Ember Room"></a>
   <ul class="nav-links">
     <li><a href="ember-way.html" style="color:var(--text)">The Ember Way</a></li>
     <li><a href="programmes.html">Programmes</a></li>
-    <li><a href="founding.html" class="nav-offer">Founding Offer<span class="offer-tag">Up to 40% off</span></a></li>
+    <li><a href="founding.html" class="nav-offer">Early Bird Offer<span class="offer-tag">Up to 20% off</span></a></li>
     <li><a href="index.html#studio">The Studio</a></li>
     <li><a href="index.html#contact">Contact</a></li>
   </ul>
@@ -277,8 +285,8 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
   <div class="hero-inner">
     <div class="hero-content">
       <p class="eyebrow">The Ember Way</p>
-      <h1>Dependable on your own body,<br><em>for the things you love.</em></h1>
-      <p class="hero-lead">We are not building fitness plans. We are building a practice — one that grows with you, adapts around your life, and stays with you long after you leave the studio.</p>
+      <h1>A body you can count on,<br><em>for the things you love.</em></h1>
+      <p class="hero-lead">Not just a fitness plan. <span class="hl">A practice that grows with you</span> and stays with you long after you leave the studio.</p>
       <blockquote class="hero-tagline">"Movement, however small, changes lives."</blockquote>
       <a href="founding.html" class="btn btn-filled">Begin with a discovery session</a>
     </div>
@@ -308,6 +316,43 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
   <div class="hero-bar"></div>
 </section>
 
+<!-- SWIPEABLE QUESTIONS -->
+<section class="ask" id="ask">
+  <p class="ask-lead">Are you someone who…</p>
+  <div class="ask-wrap">
+    <button type="button" class="ask-nav" data-d="-1" aria-label="Previous question">‹</button>
+    <div class="ask-track" tabindex="0" role="group" aria-label="Questions, swipe or use the arrows">
+      <div class="ask-slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18L14.5 7l-3.6 6.4L9 10.5z"/><path d="M14.5 7V3.5l3 1.2-3 1.2"/></svg><p>wants to climb Adam's Peak, and still be climbing at 70?</p></div>
+      <div class="ask-slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10A4.2 4.2 0 0 1 12 7.4 4.2 4.2 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z"/></svg><p>looks after everyone else first?</p></div>
+      <div class="ask-slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 12h2M19.500 12h2M8.500 12h7"/><rect x="4.500" y="8.500" width="1.800" height="7" rx=".6"/><rect x="6.700" y="6.500" width="1.800" height="11" rx=".6"/><rect x="15.500" y="6.500" width="1.800" height="11" rx=".6"/><rect x="17.700" y="8.500" width="1.800" height="7" rx=".6"/></svg><p>wants to feel strong, not just look it?</p></div>
+      <div class="ask-slide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.500 14.800A6.500 6.500 0 0 1 8.200 5a7.200 7.200 0 1 0 9.300 9.300 6.500 6.500 0 0 1-3 .5z"/><path d="M17.500 3.500v3M16 5h3M20.500 8.500v2M19.500 9.500h2"/></svg><p>wants to sleep well and wake up with energy?</p></div>
+    </div>
+    <button type="button" class="ask-nav" data-d="1" aria-label="Next question">›</button>
+  </div>
+  <div class="ask-dots">
+    <button type="button" class="on" aria-label="Show question 1 of 4"></button>
+    <button type="button" aria-label="Show question 2 of 4"></button>
+    <button type="button" aria-label="Show question 3 of 4"></button>
+    <button type="button" aria-label="Show question 4 of 4"></button>
+  </div>
+  <p class="ask-end">Then you're already one of us.</p>
+  <a href="programmes.html" class="btn ask-btn">Find your programme</a>
+</section>
+<script>
+(function(){
+  var box=document.getElementById('ask'),track=box.querySelector('.ask-track'),dots=box.querySelectorAll('.ask-dots button'),n=dots.length,stopped=false;
+  function now(){return Math.round(track.scrollLeft/track.clientWidth);}
+  function go(i){track.scrollTo({left:((i+n)%n)*track.clientWidth,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});}
+  function stop(){stopped=true;}
+  track.addEventListener('scroll',function(){var k=now();[].forEach.call(dots,function(d,i){d.className=i===k?'on':'';});},{passive:true});
+  ['pointerdown','touchstart','wheel','focusin','mouseenter'].forEach(function(e){box.addEventListener(e,stop,{passive:true});});
+  [].forEach.call(dots,function(d,i){d.addEventListener('click',function(){go(i);});});
+  [].forEach.call(box.querySelectorAll('.ask-nav'),function(b){b.addEventListener('click',function(){go(now()+ +b.dataset.d);});});
+  track.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();go(now()+1);}if(e.key==='ArrowLeft'){e.preventDefault();go(now()-1);}});
+  setInterval(function(){if(!stopped)go(now()+1);},5000);
+})();
+</script>
+
 <!-- BELIEF -->
 <section class="ew-belief" id="belief">
   <div class="inner">
@@ -318,9 +363,11 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
 <div style="width:3rem;height:2px;background:var(--acc);margin-top:1.8rem;opacity:.7"></div>
       </div>
       <div class="belief-body">
-        <p>We built Ember Room from what we have lived. We have been beginners and we have been competitors. We have trained across disciplines, worked with exceptional coaches, and spent years gathering the knowledge of what actually changes a body — and what sustains those changes over time. That knowledge is what we want to put at the centre of a studio.</p>
-        <p>What we set out to build was a space where guidance is the offer, not an afterthought. Where a complete beginner feels genuinely welcome on day one. Where the method is honest about the long game, and where the relationship between coach and member is built on real understanding of that person's body, goals, and life.</p>
-        <p>At Ember Room, your goal is not to need us forever. <span class="belief-accent">Our goal is to give you the knowledge, the strength, and the confidence to be dependable on your own body</span> — for the things you love doing most, whether you are 16, 35, 60 or 85.</p>
+        <div class="chunks one">
+        <div class="chunk"><h3>Built from experience</h3><p>We have been beginners and competitors, and learned what really changes a body and what makes it last.</p></div>
+        <div class="chunk"><h3>Welcome on day one</h3><p>Guidance is the whole point here, not an extra. Complete beginners are at home.</p></div>
+        <div class="chunk"><h3>You won't need us forever</h3><p>We want you to be able to count on your own body, whether you are 16, 35, 60 or 85.</p></div>
+        </div>
       </div>
     </div>
   </div>
@@ -331,7 +378,7 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
   <div class="inner">
     <p class="eyebrow">The Journey</p>
     <h2>A year-long arc, <em>built for one person</em></h2>
-    <p class="arc-intro body-text">We do not think in sessions. We think in seasons. Every member joins on a year-long arc, with planned recalibration every 10 to 15 sessions — a formal check-in where we re-evaluate, re-measure, and adapt your programme around where you are now, not where you were when you started.</p>
+    <p class="arc-intro body-text">We think in seasons, not sessions. <span class="hl">Every 10 to 15 sessions</span> we measure again and adapt your plan.</p>
 
     <div class="arc-track" id="arcTrack" role="tablist">
       <button class="arc-btn active" role="tab" aria-selected="true" data-step="0">Assessment</button>
@@ -346,7 +393,7 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
         <div class="arc-panel-n">01</div>
         <div class="arc-panel-body">
           <h3>Conversation &amp; Assessment</h3>
-          <p>Your journey begins with a conversation and a comprehensive assessment. We look at your movement patterns, but above all, we listen to you. You know your routine and your body better than anyone, so we work through it together: to understand you, and to help you see what has worked for you and what hasn't. Then we set your goals together. Everything from here is built on that understanding and on real data, not assumptions.</p>
+          <p><span class="hl">We listen first.</span> Then we look at how you move, and set your goals together using real data.</p>
           <div class="arc-panel-tags">
             <span class="arc-tag">In-depth conversation</span>
             <span class="arc-tag">Body composition</span>
@@ -359,7 +406,7 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
         <div class="arc-panel-n">02</div>
         <div class="arc-panel-body">
           <h3>Your Programme</h3>
-          <p>Our coaching is grounded in internationally recognised training from ACE and NASM, then shaped into a method of our own, made for Sri Lanka: our climate, our food, our daily routines and the way we live. Your programme is designed for one person: you. It is not a template. Your coach reviews every finding from your assessment and constructs a plan around your capacity, your goals, and your schedule. Before a single session is scheduled, the plan exists — and it is entirely yours.</p>
+          <p>Grounded in ACE and NASM training, then <span class="hl">made for Sri Lanka</span>: our climate, our food, our daily routines. Your plan is ready before your first session.</p>
           <div class="arc-panel-tags">
             <span class="arc-tag">ACE &amp; NASM foundations</span>
             <span class="arc-tag">Made for Sri Lanka</span>
@@ -372,9 +419,9 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
         <div class="arc-panel-n">03</div>
         <div class="arc-panel-body">
           <h3>Coached Sessions</h3>
-          <p>Every session is guided, logged, and reviewed. Your coach is with you for the full hour — not managing three clients at once. Sets, reps, weights, and notes are tracked in the Ember Room app after every session. The data builds a picture over time, and that picture is how we know when you are ready for the next phase.</p>
+          <p>Your coach <span class="hl">guides you through your own plan</span>, start to finish. Every session is logged, so we know when you are ready for more.</p>
           <div class="arc-panel-tags">
-            <span class="arc-tag">1:1 every session</span>
+            <span class="arc-tag">Coach-led every session</span>
             <span class="arc-tag">App tracking</span>
             <span class="arc-tag">Progress data</span>
             <span class="arc-tag">Coach continuity</span>
@@ -385,7 +432,7 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
         <div class="arc-panel-n">04</div>
         <div class="arc-panel-body">
           <h3>Recalibration</h3>
-          <p>Every 10 to 15 sessions, we pause. Your coach re-measures, re-assesses, and re-evaluates your progress against where you started. This is not a formality — it is the backbone of long-term results. Your programme is updated, your targets are shifted, and the next phase of your year begins with fresh clarity.</p>
+          <p>We pause, measure again and <span class="hl">compare with where you started</span>. Then your plan and targets move forward.</p>
           <div class="arc-panel-tags">
             <span class="arc-tag">Every 10–15 sessions</span>
             <span class="arc-tag">Re-measurement</span>
@@ -397,7 +444,7 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
         <div class="arc-panel-n">05</div>
         <div class="arc-panel-body">
           <h3>Owned Independence</h3>
-          <p>Our aim is not to keep you dependent on us. The year-long arc is designed to transfer knowledge, build habits, and develop your own capacity to understand your body. Members who stay do so because they want to — not because they have to. And when you are ready to train more independently, we will have made sure you know exactly how.</p>
+          <p>You learn how your body works. Members stay because <span class="hl">they want to, not because they have to</span>.</p>
           <div class="arc-panel-tags">
             <span class="arc-tag">Knowledge transfer</span>
             <span class="arc-tag">Long-term habits</span>
@@ -423,7 +470,7 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
           <span class="dim-tog">+</span>
         </div>
         <div class="dim-body">
-          <p>Training, recovery, and nutrition are not three separate habits — they are one picture of your health. We connect them from the start, ensuring that what you do in the studio is supported by how you recover, what you eat, and how you sleep.</p>
+          <p>Training, recovery, food and sleep, connected from the start.</p>
           <ul>
             <li>Strength and conditioning</li>
             <li>Active and passive recovery</li>
@@ -440,7 +487,7 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
           <span class="dim-tog">+</span>
         </div>
         <div class="dim-body">
-          <p>No single discipline owns fitness. We draw from strength training, Pilates, yoga, HIIT, plyometrics, breathwork, and mobility work — selecting the combination that your body and your goals actually need, not the one that is fashionable right now.</p>
+          <p>We choose the mix your body needs, not what is fashionable.</p>
           <ul>
             <li>Strength and resistance training</li>
             <li>Pilates and yoga</li>
@@ -457,7 +504,7 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
           <span class="dim-tog">+</span>
         </div>
         <div class="dim-body">
-          <p>Every age. Every body. Every starting point. We serve teenagers preparing for competitive sport, adults returning after years away, seniors building the strength to stay independent, and everyone in between. The method adapts. The commitment to quality does not.</p>
+          <p>Every age, every body, every starting point.</p>
           <ul>
             <li>Programmes from age 13 upward</li>
             <li>Injury and rehabilitation support</li>
@@ -474,7 +521,7 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
           <span class="dim-tog">+</span>
         </div>
         <div class="dim-body">
-          <p>We plan for the long arc — not just the next 10 sessions. The Ember Way asks: what does your health look like in five years, in twenty? Performance today, independence for life: at 70, 80, 90 and beyond. That is the lens through which every programme is designed.</p>
+          <p>We plan for how you want to live in five years, and in twenty.</p>
           <ul>
             <li>Year-long planning framework</li>
             <li>10–15 session recalibrations</li>
@@ -494,7 +541,7 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
     <div class="disc-hdr">
       <p class="eyebrow" style="color:rgba(168,96,48,.8)">Five disciplines</p>
       <h2>Five entry points<br><em>into one body</em></h2>
-      <p class="disc-intro">The human body doesn't work in silos. Our approach draws on five disciplines — each timely, each connected — that together form a complete picture of health in 2027 and beyond.</p>
+      <p class="disc-intro">Your body works as one, so we coach it that way.</p>
     </div>
   </div>
   <div style="max-width:1080px;margin-inline:auto;padding-inline:2.5rem">
@@ -515,7 +562,7 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
         </div>
         <h3>Strength &amp; Functional Movement</h3>
         <div class="disc-tile-bar"></div>
-        <p>We build strength that serves your life, not just your gym numbers. Progressive overload, resistance training, and compound movement — always designed around how you actually use your body, whether that's lifting groceries or competing on a court.</p>
+        <p><span class="hl">Strength for real life</span>, from carrying groceries to competing on a court.</p>
       </div>
 
       <div class="disc-tile">
@@ -532,7 +579,7 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
         </div>
         <h3>Nervous System &amp; Breathwork</h3>
         <div class="disc-tile-bar"></div>
-        <p>How you breathe determines how you train, how fast you recover, and how your body handles stress. Breathwork and nervous system regulation are core to every programme here — not an optional add-on. Most coaching skips this layer entirely. We start with it.</p>
+        <p><span class="hl">How you breathe</span> shapes how you train, recover and handle stress. We start with it.</p>
       </div>
 
       <div class="disc-tile">
@@ -551,7 +598,7 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
         </div>
         <h3>Recovery Science</h3>
         <div class="disc-tile-bar"></div>
-        <p>Adaptation happens between sessions, not during them. Cold water immersion, active rest protocols, and sleep science are programme components — not perks. We treat recovery as rigorously as we treat strength, because the science says they are equally important.</p>
+        <p><span class="hl">You get stronger between sessions.</span> Rest and sleep are part of the plan.</p>
       </div>
 
       <div class="disc-tile">
@@ -567,7 +614,7 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
         </div>
         <h3>Metabolic &amp; Nutritional Health</h3>
         <div class="disc-tile-bar"></div>
-        <p>Nutrition changes across life stages, training loads, and health goals — and generic advice rarely fits. We are building a partner network of registered dietitians, so members can get guidance that is specific to their programme, their body, and where they are in life right now.</p>
+        <p>Generic advice rarely fits. We are building a <span class="hl">network of registered dietitians</span> for our members.</p>
       </div>
 
       <div class="disc-tile disc-tile-5">
@@ -588,7 +635,7 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
           <h3>Movement Intelligence &amp; Longevity</h3>
           <div class="disc-tile-bar"></div>
         </div>
-        <p style="font-size:.84rem;color:rgba(245,240,235,.4);line-height:1.78">Balance, coordination, and body awareness are trainable skills — and they determine how freely you move at 70, 80, 90 and beyond. We build them deliberately into every programme, because no one talks about proprioception and spatial awareness until they've already lost some of it. We would rather start early.</p>
+        <p><span class="hl">Balance and coordination can be trained.</span> They decide how freely you move at 70, 80, 90 and beyond, so we start early.</p>
       </div>
 
     </div>
@@ -602,9 +649,11 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
     <h2>What we know, <em>we share</em></h2>
     <div class="community-grid reveal">
       <div class="community-lead">
-        <p>Being a member of Ember Room is not just access to a gym. It is access to a community of people committed to understanding their own health — and to the knowledge that makes that understanding possible.</p>
-        <p>We have spent years learning from coaches, practitioners, and researchers: the science of how the body responds to training, how habits form, how hormones affect recovery, how sleep changes everything. We want to share every bit of it.</p>
-        <p>Members are invited to regular knowledge sessions — informal, open evenings where we explore the latest thinking on health, movement, and longevity. No upsells. No agenda. Just the information we believe everyone deserves to have.</p>
+        <div class="chunks one">
+        <div class="chunk"><h3>More than a gym</h3><p>A community of people who want to understand their own health.</p></div>
+        <div class="chunk"><h3>Open evenings</h3><p>Regular, informal sessions on health, movement and living well for longer.</p></div>
+        <div class="chunk"><h3>No upsells, no agenda</h3><p>Just the information we think everyone should have.</p></div>
+        </div>
       </div>
       <div>
         <div class="edu-topics">
@@ -612,46 +661,44 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
             <span class="edu-dot"></span>
             <div>
               <div class="edu-label">Nutrition &amp; Meal Planning</div>
-              <div class="edu-desc">Practical eating principles, macronutrient guidance, and working with our dietitian partners</div>
             </div>
           </div>
           <div class="edu-topic">
             <span class="edu-dot"></span>
             <div>
               <div class="edu-label">Sleep Science &amp; Recovery</div>
-              <div class="edu-desc">How sleep affects muscle repair, hormones, and cognitive performance — and how to protect it</div>
             </div>
           </div>
           <div class="edu-topic">
             <span class="edu-dot"></span>
             <div>
               <div class="edu-label">Hormonal Health Across Life Stages</div>
-              <div class="edu-desc">How hormones change with age, stress, and training — and what that means for your programme</div>
             </div>
           </div>
           <div class="edu-topic">
             <span class="edu-dot"></span>
             <div>
               <div class="edu-label">Behavioural Change &amp; Habit Formation</div>
-              <div class="edu-desc">The neuroscience of lasting habits, motivation, and building a practice that stays</div>
             </div>
           </div>
           <div class="edu-topic">
             <span class="edu-dot"></span>
             <div>
               <div class="edu-label">Breathwork &amp; Stress Management</div>
-              <div class="edu-desc">Techniques rooted in physiology for calming the nervous system and improving training output</div>
             </div>
           </div>
           <div class="edu-topic">
             <span class="edu-dot"></span>
             <div>
               <div class="edu-label">Movement Across Ageing</div>
-              <div class="edu-desc">How to stay strong and independent at 70, 80 and beyond — and why starting now, at any age, is always the right time</div>
             </div>
           </div>
         </div>
       </div>
+    </div>
+    <div class="ew-photos two">
+      <img src="images/coach-studio.jpg" alt="An Ember Room coach in the studio" loading="lazy" style="object-position:center 30%">
+      <img src="images/community-wall.jpg" alt="Guests adding notes to the Fitness means wall" loading="lazy" style="object-position:center 60%">
     </div>
   </div>
 </section>
@@ -661,7 +708,15 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
   <div class="inner">
     <p class="eyebrow" style="color:rgba(168,96,48,.7)">Lake Drive, Colombo 05</p>
     <h2>Warm, calm and<br><em>unmistakably ours</em></h2>
-    <p class="space-sub">We have everything a serious training space needs: free weights, resistance equipment, mirrors, cardio, and a dedicated recovery area. What we have been deliberate about is how all of it feels. The layout. The light. The materials. The atmosphere. Equipment for every method, and methods for every person — in a space warm enough that you never feel judged for walking through the door.</p>
+    <p class="space-sub">Everything a serious training space needs, in a place <span class="hl">warm enough that you never feel judged</span> for walking through the door.</p>
+    <div class="ew-photos three six" style="margin-bottom:3.5rem">
+      <img src="images/venue-entrance.jpg" alt="The Ember Room building and front entrance in the morning light" loading="lazy" style="object-position:center 40%">
+      <img src="images/venue-strength.jpg" alt="Power rack and weight plates beside the studio windows" loading="lazy" style="object-position:center">
+      <img src="images/studio-mural.jpg" alt="The movement mural in the studio" loading="lazy" style="object-position:70% center">
+      <img src="images/venue-mirror.jpg" alt="Arched mirror with fresh flowers" loading="lazy" style="object-position:center 75%">
+      <img src="images/venue-washroom.jpg" alt="Washroom with a softly lit oval mirror" loading="lazy" style="object-position:center">
+      <img src="images/changing-basin.jpg" alt="Changing room basin with green tiles and plants" loading="lazy" style="object-position:center 70%">
+    </div>
     <div class="space-pillars">
       <div class="space-pill">
         <div class="space-pill-icon">◎</div>
@@ -669,11 +724,11 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
       </div>
       <div class="space-pill">
         <div class="space-pill-icon">◎</div>
-        <div class="space-pill-label">Ice bath &amp; recovery</div>
+        <div class="space-pill-label">Free weights &amp; racks</div>
       </div>
       <div class="space-pill">
         <div class="space-pill-icon">◎</div>
-        <div class="space-pill-label">Cardio studio</div>
+        <div class="space-pill-label">Assessment room</div>
       </div>
       <div class="space-pill">
         <div class="space-pill-icon">◎</div>
@@ -720,7 +775,7 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
         <h4>Connect</h4>
         <ul>
           <li><a href="https://wa.me/94771878772" target="_blank" rel="noopener">WhatsApp</a></li>
-          <li><a href="mailto:emberroomlk@gmail.com">Email us</a></li>
+          <li><a href="mailto:team@emberroom.fitness">Email us</a></li>
           <li><a href="https://www.instagram.com/emberroomlk/" target="_blank" rel="noopener">Instagram</a></li>
           <li><a href="https://ember-room-app.onrender.com/" target="_blank" rel="noopener">Member login</a></li>
         </ul>
@@ -728,6 +783,7 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
     </div>
     <div class="f-bottom">
       <span>© 2026 Ember Room (Pvt) Ltd · Colombo, Sri Lanka</span>
+      <span><a href="terms.html" class="f-terms">Terms &amp; Conditions</a></span>
       <span>Designed with intention.</span>
     </div>
   </div>
@@ -868,3 +924,4 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
   setTimeout(function(){ cycle(); setInterval(cycle, calm ? 3500 : 2300); }, 1800);
 })();
 </script>
+<script src="menu.js"></script>

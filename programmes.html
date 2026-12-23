@@ -231,6 +231,12 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
 .f-bottom{border-top:1px solid rgba(245,240,235,.07);padding-top:1.4rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;font-size:.7rem;color:rgba(245,240,235,.28)}
 
 /* RESPONSIVE */
+/* COACHING PHOTOS */
+.moments{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;max-width:1080px;margin:4rem auto 0}
+.moments img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
+@media(max-width:1160px){.moments{margin-inline:2.5rem}}
+@media(max-width:900px){.moments{margin:2.5rem 1.5rem 0;gap:.8rem;grid-template-columns:1fr 1fr}.moments img:first-child{grid-column:1/-1}}
+
 @media(max-width:900px){
   .nav-main{padding:.85rem 1.5rem}
   .nav-links{display:none}
@@ -253,6 +259,7 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
   .sports-grid{grid-template-columns:1fr 1fr}
 }
 </style>
+<link rel="stylesheet" href="chunks.css">
 
 <!-- NAV -->
 <header class="site-header">
@@ -261,7 +268,7 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
   <ul class="nav-links">
     <li><a href="ember-way.html">The Ember Way</a></li>
     <li><a href="programmes.html" class="active" style="color:var(--text)">Programmes</a></li>
-    <li><a href="founding.html" class="nav-offer">Founding Offer<span class="offer-tag">Up to 40% off</span></a></li>
+    <li><a href="founding.html" class="nav-offer">Early Bird Offer<span class="offer-tag">Up to 20% off</span></a></li>
     <li><a href="index.html#studio">The Studio</a></li>
     <li><a href="index.html#contact">Contact</a></li>
   </ul>
@@ -286,7 +293,7 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
       <div class="pg-hero-text">
         <span class="eyebrow">Private Coaching · Colombo, Sri Lanka</span>
         <h1>Find your<br><em>programme</em></h1>
-        <p class="hero-lead">Great coaching begins with listening. Every programme opens with a discovery session: we map exactly where you are today, combine your goals with our input and measurable parameters, and define what success looks like for you. Every session that follows is built from that.</p>
+        <p class="hero-lead">Every programme starts with a <span class="hl">Discovery Session</span>. We see where you are today, set goals together, and build from there.</p>
         <a href="founding.html" class="btn btn-filled">Book a discovery session</a>
       </div>
       <div class="pg-hero-aside">
@@ -295,7 +302,7 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
             <div class="glance-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
             <div>
               <div class="glance-label">Individual</div>
-              <div class="glance-desc">One-on-one coaching: from 10 sessions to a full year</div>
+              <div class="glance-desc">Private coaching: from 10 sessions to a full year</div>
             </div>
           </a>
           <a href="#couples" class="glance-item">
@@ -316,7 +323,7 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
             <div class="glance-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
             <div>
               <div class="glance-label">Guided Focus</div>
-              <div class="glance-desc">Careful, supported coaching for seniors and recovery</div>
+              <div class="glance-desc">Seniors and recovery, with a coach just for you</div>
             </div>
           </a>
         </div>
@@ -337,7 +344,13 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
 <!-- FOUNDING STRIP -->
 <div class="founding">
   <span class="pulse"></span>
-  <p><strong>Founding offer: up to 40% off standard pricing.</strong> For our first 10 members, paid by 31 December 2026. <a href="founding.html" style="color:#E9A06A;text-decoration:none">See the founding offer →</a></p>
+  <p><strong>Early Bird Offer</strong> · One time only · Save up to 20% · Limited places · <a href="founding.html" style="color:#E9A06A;text-decoration:none">See early bird prices →</a></p>
+</div>
+
+<div class="moments">
+  <img src="images/coaching-assessment.jpg" alt="A coach taking notes during a movement assessment" loading="lazy">
+  <img src="images/coaching-one-on-one.jpg" alt="A coach working with a client" loading="lazy">
+  <img src="images/coaching-dumbbells.jpg" alt="A coach and client at the dumbbell rack" loading="lazy">
 </div>
 
 <!-- ============================================================
@@ -347,8 +360,8 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
   <div class="inner">
     <div class="sec-header">
       <span class="eyebrow">Programme 01</span>
-      <h2>Individual — <em>one-on-one coaching</em></h2>
-      <p>Your full session with your coach. You set the goals — your coach builds the programme, tracks your progress, and adjusts as you move forward. The more sessions you commit to, the more you save per session.</p>
+      <h2>Individual — <em>private coaching</em></h2>
+      <p>A coach guides you through a plan made for you. <span class="hl">The more sessions you choose, the less each one costs.</span></p>
     </div>
 
     <div class="tiers">
@@ -362,13 +375,13 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
         <div class="tier-per">LKR 3,500 per session</div>
         <div class="tier-divider"></div>
         <ul class="tier-features">
-          <li>Complimentary discovery session, included with every programme</li>
-          <li>Personalised programme built for you</li>
-          <li>App access to track sessions and progress</li>
+          <li>Discovery Session included</li>
+          <li>A programme built for you</li>
+          <li>App access</li>
           <li>Coach notes after every session</li>
-          <li>Coaching team available for your questions at set hours</li>
+          <li>Team support at set hours</li>
         </ul>
-        <a href="founding.html" class="tier-btn-ghost">Get started</a>
+        <a href="founding.html#offer" class="tier-btn-ghost">Get started</a>
       </div>
 
       <!-- TIER 2: 20 sessions — popular -->
@@ -384,14 +397,14 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
         <div class="tier-per">LKR 3,250 per session · save LKR 250 vs starter rate</div>
         <div class="tier-divider"></div>
         <ul class="tier-features">
-          <li>Complimentary discovery session, included with every programme</li>
-          <li>Personalised programme built for you</li>
-          <li>App access to track sessions and progress</li>
+          <li>Discovery Session included</li>
+          <li>A programme built for you</li>
+          <li>App access</li>
           <li>Coach notes after every session</li>
-          <li>Coaching team available for your questions at set hours</li>
+          <li>Team support at set hours</li>
           <li>Mid-programme reassessment included</li>
         </ul>
-        <a href="founding.html" class="tier-btn">Get started</a>
+        <a href="founding.html#offer" class="tier-btn">Get started</a>
       </div>
 
       <!-- TIER 3: 30 sessions -->
@@ -406,15 +419,15 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
         <div class="tier-per">LKR 3,000 per session · save LKR 500 vs starter rate</div>
         <div class="tier-divider"></div>
         <ul class="tier-features">
-          <li>Complimentary discovery session, included with every programme</li>
-          <li>Personalised programme built for you</li>
-          <li>App access to track sessions and progress</li>
+          <li>Discovery Session included</li>
+          <li>A programme built for you</li>
+          <li>App access</li>
           <li>Coach notes after every session</li>
-          <li>Coaching team available for your questions at set hours</li>
+          <li>Team support at set hours</li>
           <li>Two full reassessments throughout</li>
           <li>Priority scheduling</li>
         </ul>
-        <a href="founding.html" class="tier-btn-ghost">Get started</a>
+        <a href="founding.html#offer" class="tier-btn-ghost">Get started</a>
       </div>
 
     </div><!-- /tiers -->
@@ -422,7 +435,7 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
     <!-- LONG-TERM: EVOLVE & EMBER YEAR -->
     <div class="tiers-long-head">
       <span class="tiers-long-eyebrow">New · Long-term programmes</span>
-      <p>For members ready to commit to real change. The lowest per-session rates, plus Open Floor access: train on your own at set off-peak times, with a coach on the floor, once your coach has signed off your onboarding.</p>
+      <p>Our lowest rates per session, plus <span class="hl">Open Floor access</span>: train on your own at set off-peak times, with a coach on the floor, once your coach signs off your onboarding.</p>
     </div>
     <div class="tiers tiers-long">
 
@@ -439,11 +452,11 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
         <ul class="tier-features">
           <li>Everything in Transformational</li>
           <li>Open Floor access once your onboarding is complete</li>
-          <li>Freeze for up to 4 weeks for travel or medical reasons</li>
-          <li>Unused sessions can be transferred to a family member</li>
-          <li>Pay in full and get 2 complimentary ice baths</li>
+          <li>Freeze for up to 4 weeks for travel, or 8 weeks for medical reasons</li>
+          <li>Unused sessions can be transferred once to family or a friend</li>
+          <li>Pay in full and get 2 complimentary ice baths (coming soon)</li>
         </ul>
-        <a href="founding.html" class="tier-btn-ghost">Get started</a>
+        <a href="founding.html#offer" class="tier-btn-ghost">Get started</a>
       </div>
 
       <div class="tier">
@@ -459,10 +472,9 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
         <ul class="tier-features">
           <li>Everything in Evolve</li>
           <li>Open Floor access for the whole year</li>
-          <li>Option to pay in two instalments</li>
-          <li>Pay in full and get 4 complimentary ice baths</li>
+          <li>Pay in full and get 4 complimentary ice baths (coming soon)</li>
         </ul>
-        <a href="founding.html" class="tier-btn">Get started</a>
+        <a href="founding.html#offer" class="tier-btn">Get started</a>
       </div>
 
     </div><!-- /tiers-long -->
@@ -489,7 +501,7 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
         <div class="include-item">
           <svg class="inc-icon" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="9" r="5"/><path d="M3 24c0-5 4-8 8-8s8 3 8 8"/><path d="M20 3l2 2 4-4"/></svg>
           <div class="inc-title">Private studio</div>
-          <p>Every session is one-on-one in a calm, private space — no queues, no distractions.</p>
+          <p>Every session is coach-led, in a calm studio away from a busy gym floor.</p>
         </div>
       </div>
     </div>
@@ -504,7 +516,7 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
     <div class="sec-header">
       <span class="eyebrow">Programme 02</span>
       <h2>Train Together — <em>two people, one session</em></h2>
-      <p>Two people training together at the same time: friends, partners, siblings, training pairs. Your coach works with both of you in one session, but each person gets their own assessment and their own programme. The session is shared; the results are personal.</p>
+      <p>Friends, partners, siblings or training pairs. <span class="hl">The session is shared; the results are personal.</span></p>
     </div>
     <div class="couples-layout">
       <div>
@@ -574,22 +586,18 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
         </div><!-- /couples-tiers -->
 
         <div class="couples-features">
-          <div class="couple-feat">
-            <div class="couple-feat-title">Two separate assessments — one shared session</div>
-            <p>Your coach assesses each person individually, then designs two programmes that work in parallel. Different fitness levels, different goals — that's fine. You're never held back by each other.</p>
-          </div>
-          <div class="couple-feat">
-            <div class="couple-feat-title">Each programme evolves on its own</div>
-            <p>One person progressing faster? The programmes adjust independently. You each grow at your own pace — in the same session.</p>
-          </div>
+          <div class="chunks two">
+        <div class="chunk"><h3>Two assessments</h3><p>Each of you is assessed on your own, so different levels and goals are fine.</p></div>
+        <div class="chunk"><h3>Two plans</h3><p>Each plan moves at its own pace. Nobody is held back.</p></div>
+      </div>
         </div>
         <div class="couples-note">
-          <strong>How the session works:</strong> Your coach runs the full session for both of you simultaneously, using paired or alternating formats depending on your programmes.
+          <strong>How it works:</strong> one coach guides you both for the full session, together or taking turns.
         </div>
         <a href="https://wa.me/94771878772?text=Hi%20Ember%20Room%2C%20I%27d%20like%20to%20ask%20about%20Train%20Together." target="_blank" rel="noopener" class="btn btn-filled">Enquire about training together</a>
       </div>
       <div>
-        <div class="couples-img" role="img" aria-label="Functional training wall" style="background:#5C3D28 url('images/main-right.jpg') center/cover no-repeat"></div>
+        <div class="couples-img" role="img" aria-label="Two people working through a partner exercise" style="background:#5C3D28 url('images/train-together.jpg') 60% center/cover no-repeat"></div>
       </div>
     </div>
   </div>
@@ -603,12 +611,14 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
     <div class="sec-header">
       <span class="eyebrow">Programme 03</span>
       <h2>Youth &amp; Athletic — <em>young athletes</em></h2>
-      <p>Conditioning built around the sport, the season, and the athlete's stage of development. Not a scaled-down adult programme — a proper foundation for young bodies in training.</p>
+      <p>Training built around <span class="hl">the sport, the season and the stage of growth</span>. Not a scaled-down adult programme.</p>
     </div>
     <div class="youth-layout">
       <div class="youth-content">
-        <p>Young athletes need conditioning that respects how they're growing and takes their sport seriously. Before any programme is written, your athlete is assessed for their sport, their position, and where they are physically. Everything follows from that.</p>
-        <p>Programmes are reviewed at the start of each new season so the training keeps pace with the competition schedule and any physical changes.</p>
+        <div class="chunks two">
+        <div class="chunk"><h3>Assessed first</h3><p>We look at their sport, their position and where they are physically.</p></div>
+        <div class="chunk"><h3>Reviewed every season</h3><p>Training keeps pace with competitions and growth.</p></div>
+      </div>
         <!-- YOUTH PRICING -->
         <div class="couples-tiers" style="margin-bottom:1.75rem">
 
@@ -665,12 +675,12 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
           </div>
         </div>
         <div class="youth-note">
-          <strong>Note:</strong> We work with individual athletes only — not team groups or squad sessions. Parents are welcome to be involved for athletes under 16.
+          <strong>Note:</strong> Individual athletes only, not squads. Parents of under-16s are welcome to be involved.
         </div>
         <a href="https://wa.me/94771878772?text=Hi%20Ember%20Room%2C%20I%27d%20like%20to%20ask%20about%20Youth%20%26%20Athletic%20coaching." target="_blank" rel="noopener" class="btn btn-filled">Enquire for your athlete</a>
       </div>
       <div>
-        <div class="youth-img" role="img" aria-label="Main training floor" style="background:#5C3D28 url('images/main-floor.jpg') center/cover no-repeat"></div>
+        <div class="youth-img" role="img" aria-label="Soft-focus photo of a coach and a young athlete with a medicine ball" style="background:#5C3D28 url('images/youth-coaching.jpg') 45% center/cover no-repeat"></div>
       </div>
     </div>
   </div>
@@ -684,29 +694,22 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
     <div class="sec-header">
       <span class="eyebrow">Programme 04</span>
       <h2>Guided Focus — <em>senior fitness &amp; rehab</em></h2>
-      <p>Thoughtful, attentive coaching for two groups who deserve it most: seniors who want to stay strong, mobile and independent, and anyone returning from injury, surgery or chronic pain.</p>
+      <p>Careful coaching <span class="hl">at your pace</span>, adapted to your health history.</p>
     </div>
     <div class="rehab-layout">
       <div class="rehab-content">
-        <p><strong>Senior fitness.</strong> Our coaches are experienced with senior clients and adapt every session to your body, your health history and your pace. Sessions build the strength, balance and mobility that keep everyday life easy, from climbing the stairs to carrying your grandchildren.</p>
-        <p><strong>Injury &amp; rehab.</strong> Whether you're recovering from an injury, managing chronic pain or rebuilding after surgery, your coach begins at what's safe, builds carefully, and only progresses when you're truly ready.</p>
+        <div class="promise"><h3>One coach, just for you. Guaranteed.</h3><p>Your coach works only with you, for every Guided Focus session.</p></div>
+        <div class="chunks two">
+        <div class="chunk"><h3>Senior fitness</h3><p>Strength, balance and mobility for everyday life, from the stairs to lifting your grandchildren.</p></div>
+        <div class="chunk"><h3>Injury &amp; rehab</h3><p>We begin at what is safe, build carefully, and progress only when you are ready.</p></div>
+      </div>
         <div class="rehab-feats">
-          <div class="rehab-feat">
-            <div class="rehab-feat-title">Coaches experienced with senior clients</div>
-            <p>Not a physio clinic and not a general gym. Our coaches know how to train seniors safely, choosing every exercise for balance, joint health and long-term independence.</p>
-          </div>
-          <div class="rehab-feat">
-            <div class="rehab-feat-title">In-depth initial assessment</div>
-            <p>Your coach takes time to understand your history, current limitations, and what movement feels safe — before any programme is written.</p>
-          </div>
-          <div class="rehab-feat">
-            <div class="rehab-feat-title">Gradual, structured progression</div>
-            <p>No rushing. The programme advances only when you're physically ready, with regular check-ins to adjust as you recover.</p>
-          </div>
-          <div class="rehab-feat">
-            <div class="rehab-feat-title">Coordination with your medical team</div>
-            <p>If you're working with a physio or specialist, your coach can work alongside their guidance — not against it.</p>
-          </div>
+          <ul class="ticks">
+            <li>Coaches experienced with senior clients</li>
+            <li>A full assessment before anything is planned</li>
+            <li>Regular check-ins to adjust as you go</li>
+            <li>We work alongside your doctor or physio</li>
+          </ul>
         </div>
         <!-- GUIDED FOCUS PRICING -->
         <div class="couples-tiers" style="margin-bottom:1.5rem">
@@ -774,12 +777,12 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
         </div><!-- /guided focus pricing -->
 
         <div class="rehab-note">
-          Your exact programme structure will be confirmed at your initial assessment, where your coach can tailor the approach to your needs.
+          Your coach confirms your exact programme at your first assessment.
         </div>
         <a href="https://wa.me/94771878772?text=Hi%20Ember%20Room%2C%20I%27d%20like%20to%20ask%20about%20Guided%20Focus." target="_blank" rel="noopener" class="btn btn-filled">Talk to us about your needs</a>
       </div>
       <div>
-        <div class="rehab-img" role="img" aria-label="Ice bath recovery area" style="background:#5C3D28 url('images/ice-bath.jpg') center/cover no-repeat"></div>
+        <div class="rehab-img" role="img" aria-label="Soft-focus photo of a coach supporting a client through a balance exercise" style="background:#5C3D28 url('images/guided-focus.jpg') 55% center/cover no-repeat"></div>
       </div>
     </div>
   </div>
@@ -795,15 +798,15 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
     </div>
     <div class="addons-grid">
       <div class="addon">
-        <span class="addon-tag">Recovery</span>
+        <span class="addon-tag">Recovery</span> <span class="addon-tag soon">Coming soon</span>
         <div class="addon-name">Ice Baths</div>
-        <p>Cold water immersion after your sessions or as a standalone visit. A powerful recovery tool for reducing soreness, resetting the system, and building mental resilience.</p>
+        <p>After a session or on its own, to ease soreness and reset.</p>
         <div class="addon-price">LKR 2,500 per session</div>
       </div>
       <div class="addon">
         <span class="addon-tag">Group</span>
         <div class="addon-name">Studio Social</div>
-        <p>Book the studio for a private group session: hen's, birthday, a friend group, team outing, or any occasion. Led by one of our coaches. Open to any group, any size, any reason.</p>
+        <p>A private group session led by a coach: birthdays, hens, friends or team outings.</p>
         <div class="addon-price">Contact us for rates</div>
       </div>
     </div>
@@ -813,7 +816,7 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
 <!-- OTHER SERVICES -->
 <div class="other-services" id="other">
   <h2>Not sure which<br><em>fits you?</em></h2>
-  <p>We also work with specific goals and situations that don't fit neatly into a programme. Get in touch and we'll talk through what would work best for you.</p>
+  <p>Tell us your goal and we'll suggest what fits.</p>
   <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
     <a href="founding.html" class="btn btn-filled">Book a discovery session</a>
     <a href="https://wa.me/94771878772" target="_blank" rel="noopener" class="btn btn-ghost">Ask a question</a>
@@ -828,34 +831,34 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
       <h2>Common <em>questions</em></h2>
     </div>
     <div class="faq-list">
-      <div class="faq-item">
-        <div class="faq-q">Do sessions expire?</div>
-        <div class="faq-a">We recommend completing 10 sessions within a month to a month and a half to get the most out of your programme, and your coach will help you set a schedule that keeps you on track from the start. We also understand that life happens. Selected programmes can be frozen for travel or illness, and we can consider transferring unused sessions depending on how many you have left. Just talk to us.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">Can I upgrade from 10 sessions to more later?</div>
+      <details class="faq-item">
+        <summary class="faq-q">Do sessions expire?</summary>
+        <div class="faq-a">Yes. We suggest a finish time for each programme, because steady training gets the best results. If life gets in the way, you have longer: 10 sessions are valid for 2 months, 20 for 4, 30 for 6, 60 for 8 and 120 for 14. You can freeze your programme for travel or medical reasons, or transfer unused sessions once to family or a friend. See our <a href="terms.html" style="color:var(--acc)">Terms &amp; Conditions</a>.</div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">Can I upgrade from 10 sessions to more later?</summary>
         <div class="faq-a">Yes. If you want to extend after starting, you can top up and the bulk savings will apply to the additional sessions. Ask your coach for the current top-up rates.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">Is there a fee for the initial assessment?</div>
-        <div class="faq-a">A standalone assessment is 5,000 LKR. If you book a programme at the same time, the assessment is included at no extra charge; it's only billed separately if you come in for a consultation without committing to a package on the day. During our grand opening, standalone assessments will also be offered at a discount.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">What does the Ember Room app do?</div>
-        <div class="faq-a">The app will give you access to your programme, session logs, progress benchmarks and direct messaging with your coach, with AI coaching insights coming soon. It's currently in development: founding members will be the first to use it, and features will roll out in stages.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">What is a Discovery Session?</div>
-        <div class="faq-a">A paid introductory session (5,000 LKR) where you meet your coach, go through your initial assessment and see the space. If you go ahead and book a programme on the same day, the fee is waived; you pay only for the programme. To learn more about how we coach, read <a href="ember-way.html" style="color:var(--acc)">The Ember Way</a>.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">If I join now, when does my programme start?</div>
-        <div class="faq-a">Pay by 31 December 2026 to secure a founding rate, and your programme starts from January, once we open on 2 January 2027. Your coach will agree your start date and schedule with you.</div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q">I'm a senior, or I have an injury — which programme is right for me?</div>
-        <div class="faq-a">The Guided Focus programme is built for exactly this. Our coaches are experienced with senior clients and with people recovering from injury, so every session is careful and attentive. Get in touch and we'll discuss your situation before recommending anything.</div>
-      </div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">Is there a fee for the initial assessment?</summary>
+        <div class="faq-a">It is included free when you book a programme at the same time. On its own, an assessment is LKR 5,000. We will also have a discount on standalone assessments during our grand opening.</div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">What does the Ember Room app do?</summary>
+        <div class="faq-a">Your programme, session logs, progress and messages with your coach, with AI coaching insights coming soon. It is in development: founding members will use it first, and features will arrive in stages.</div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">What is a Discovery Session?</summary>
+        <div class="faq-a">Your first visit (LKR 5,000): meet your coach, do your assessment and see the space. Book a programme the same day and the fee is waived. To learn more about how we coach, read <a href="ember-way.html" style="color:var(--acc)">The Ember Way</a>.</div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">If I join now, when does my programme start?</summary>
+        <div class="faq-a">Your programme starts from January, once we open on 2 January 2027. Your coach will agree the date with you. Early bird prices are open now, while places last.</div>
+      </details>
+      <details class="faq-item">
+        <summary class="faq-q">I'm a senior, or I have an injury — which programme is right for me?</summary>
+        <div class="faq-a">Guided Focus. Our coaches are experienced with seniors and with people recovering from injury, and you always have a coach to yourself. Message us and we'll talk it through before recommending anything.</div>
+      </details>
     </div>
   </div>
 </section>
@@ -888,7 +891,7 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
         <h4>Connect</h4>
         <ul>
           <li><a href="https://wa.me/94771878772" target="_blank" rel="noopener">WhatsApp</a></li>
-          <li><a href="mailto:emberroomlk@gmail.com">Email us</a></li>
+          <li><a href="mailto:team@emberroom.fitness">Email us</a></li>
           <li><a href="https://www.instagram.com/emberroomlk/" target="_blank" rel="noopener">Instagram</a></li>
           <li><a href="https://ember-room-app.onrender.com/" target="_blank" rel="noopener">Member login</a></li>
         </ul>
@@ -896,6 +899,7 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
     </div>
     <div class="f-bottom">
       <span>© 2026 Ember Room (Pvt) Ltd · Colombo, Sri Lanka</span>
+      <span><a href="terms.html" class="f-terms">Terms &amp; Conditions</a></span>
       <span>Designed with intention.</span>
     </div>
   </div>
@@ -918,4 +922,5 @@ footer{background:var(--carbon);padding:4rem 2.5rem 2rem}
 })();
 </script>
 
+<script src="menu.js"></script>
 </body></html>
